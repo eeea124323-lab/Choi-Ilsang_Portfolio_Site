@@ -33,7 +33,7 @@ p{font-size: 14px;line-height: 24px;color: #313131;}
 
 /*섹션 배경*/
 .section{
-    background-image: url(img/소재/bg01.png);
+    background-image: url(소재/bg01.png);
     background-size: cover;
     background-repeat: no-repeat; 
     width: 100%;
